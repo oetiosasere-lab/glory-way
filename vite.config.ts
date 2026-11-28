@@ -9,6 +9,7 @@ import { mcpPlugin } from "@lovable.dev/mcp-js/stacks/tanstack/vite";
 
 if (process.env.VERCEL) {
   process.env.NITRO_PRESET = "vercel";
+  process.env.NODE_ENV = "production";
 }
 
 export default defineConfig({
